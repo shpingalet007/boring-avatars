@@ -1,13 +1,38 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+:root {
+  --sp-xs: 0.25rem;
+  --sp-s: 0.5rem;
+  --sp-m: 1rem;
+  --sp-l: 1.5rem;
+  --sp-xl: 3rem;
+
+  --textbox-x: 0.8rem;
+  --textbox-y: 0.4rem;
+  --textbox: 0.4rem 1rem;
+
+  --pagePadding: var(--sp-l);
+  --buttonHeight: 1.8rem;
+
+  --c-fieldHover: hsla(0, 0%, 0%, 0.15);
+  --c-fieldFocus: hsla(0, 0%, 0%, 0.3);
+  --c-background: hsl(0, 0%, 100%);
+  --c-body: hsl(0, 0%, 20%);
+  --c-button: hsla(0, 0%, 0%, 0.1);
+  --c-buttonHover: hsla(0, 0%, 0%, 0.2);
+  --c-fade: hsla(0, 0%, 0%, 0.4);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
-    monospace;
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu',
+    'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--c-background);
+  color: var(--c-body);
 }
